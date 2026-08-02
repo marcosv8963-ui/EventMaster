@@ -1,0 +1,18 @@
+/* EventMaster - estilos simples, complementares ao Bootstrap */
+
+body {
+  background-color: #f5f5f5;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+footer {
+  padding: 1rem 0;
+  color: #6c757d;
+}
+
+.card .display-6 {
+  font-weight: bold;
+}
